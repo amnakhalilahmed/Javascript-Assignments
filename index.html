@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignments</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 30px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #173b68;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .assignment {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        h2 {
+            color: #173b68;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+
+        .question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 13px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        button {
+            background: #173b68;
+            color: white;
+            border: none;
+            padding: 10px 17px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        
+
+        .output {
+           
+            padding: 18px;
+            border-radius: 8px;
+            margin-top: 20px;
+            min-height: 50px;
+            line-height: 1.7;
+            overflow-wrap: anywhere;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Assignments</h1>
+
+    <!-- assignment 1 -->
+    <div class="assignment">
+        <h2>Assignment 1 - Alerts</h2>
+
+        <div class="question"><span>1. Greet website visitor</span>
+            <button onclick="alert('Welcome to our website!')">1</button></div>
+
+        <div class="question"><span>2. Display error message</span>
+            <button onclick="alert('Error! Please enter a valid password.')">2</button></div>
+
+        <div class="question"><span>3. Display message with line break</span>
+            <button onclick="alert('Welcome to JS Land...\nHappy Coding!')">3</button></div>
+
+        <div class="question"><span>4. Display messages in sequence</span>
+            <button onclick="alert('Welcome to JS Land...'); alert('Happy Coding!')">4</button></div>
+
+        <div class="question"><span>5. Developer console alert</span>
+            <button onclick="alert('Hello... I can JS through my browser console')">5</button></div>
+
+        <div class="question"><span>6. Alert in website project</span>
+            <button onclick="alert('Welcome to my website!')">6</button></div>
+
+        <div class="question"><span>7. Script placement</span>
+            <button onclick="showOutput('JavaScript can be placed in Head, Body, or an external JS file.')">7</button></div>
+    </div>
+
+    <!-- assignment 2 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 2 - Variables for Strings</h2>
+
+        <div class="question"><span>1. Declare username</span>
+            <button onclick="showOutput('Username variable declared.')">1</button></div>
+
+        <div class="question"><span>2. Declare myName</span>
+            <button onclick="showOutput(myName)">2</button></div>
+
+        <div class="question"><span>3. Display Hello World</span>
+            <button onclick="showOutput(message)">3</button></div>
+
+        <div class="question"><span>4. Student biodata</span>
+            <button onclick="showOutput(studentName + '<br>' + studentAge + '<br>' + course)">4</button></div>
+
+        <div class="question"><span>5. Display PIZZA pattern</span>
+            <button onclick="showOutput(pizza.replaceAll('\n','<br>'))">5</button></div>
+
+        <div class="question"><span>6. Email address</span>
+            <button onclick="showOutput('My email address is ' + email)">6</button></div>
+
+        <div class="question"><span>7. Book message</span>
+            <button onclick="showOutput('I am trying to learn from the Book ' + book)">7</button></div>
+
+        <div class="question"><span>Q8. Write HTML through JavaScript</span>
+            <button onclick="showOutput('Yah! I can write HTML content through JavaScript')">Q8</button></div>
+
+        <div class="question"><span>Q9. Display special characters</span>
+            <button onclick="alert(design); showOutput(design)">Q9</button></div>
+    </div> -->
+
+    <!-- assignment 3 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 3 - Variables for Numbers</h2>
+
+        <div class="question"><span>1. Display age</span>
+            <button onclick="alert('I am ' + age + ' years old')">1</button></div>
+
+        <div class="question"><span>2. Website visit count</span>
+            <button onclick="showOutput('You have visited this site ' + visitCount + ' times')">2</button></div>
+
+        <div class="question"><span>3. Birth year and data type</span>
+            <button onclick="showOutput('My birth year is ' + birthYear + '<br>Data type: ' + typeof birthYear)">3</button></div>
+
+        <div class="question"><span>4. Clothing store order</span>
+            <button onclick="showOutput(visitorName + ' ordered ' + quantity + ' ' + productTitle + '(s) on XYZ Clothing store')">4</button></div>
+    </div> -->
+
+    <!-- assignment 4 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 4 - Variable Names</h2>
+
+        <div class="question"><span>1. Declare 3 variables</span>
+            <button onclick="ssignment41()">1</button></div>
+
+        <div class="question"><span>2. Legal and illegal variable names</span>
+            <button onclick="ssignment42()">2</button></div>
+
+        <div class="question"><span>3. Rules for naming variables</span>
+            <button onclick="ssignment43()">3</button></div>
+    </div> -->
+
+    <!-- assignment 5 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 5 - Math Expressions</h2>
+
+        <div class="question"><span>1. Add two numbers</span>
+            <button onclick="ssignment51()">1</button></div>
+
+        <div class="question"><span>2. Arithmetic operations</span>
+            <button onclick="ssignment52()">2</button></div>
+
+        <div class="question"><span>3. Increment and decrement</span>
+            <button onclick="ssignment53()">3</button></div>
+
+        <div class="question"><span>4. Movie ticket cost</span>
+            <button onclick="ssignment54()">4</button></div>
+
+        <div class="question"><span>5. Multiplication table</span>
+            <button onclick="ssignment55()">5</button></div>
+
+        <div class="question"><span>6. Temperature converter</span>
+            <button onclick="ssignment56()">6</button></div>
+
+        <div class="question"><span>7. Shopping cart</span>
+            <button onclick="ssignment57()">7</button></div>
+
+        <div class="question"><span>Q8. Student percentage</span>
+            <button onclick="ssignment5Q8()">Q8</button></div>
+
+        <div class="question"><span>Q9. Currency converter</span>
+            <button onclick="ssignment5Q9()">Q9</button></div>
+
+        <div class="question"><span>10. Arithmetic expression</span>
+            <button onclick="ssignment510()">10</button></div>
+
+        <div class="question"><span>11. Age calculator</span>
+            <button onclick="ssignment511()">11</button></div>
+
+        <div class="question"><span>12. Geometrizer</span>
+            <button onclick="ssignment512()">12</button></div>
+
+        <div class="question"><span>13. Lifetime supply calculator</span>
+            <button onclick="ssignment513()">13</button></div>
+    </div> -->
+
+    <!-- assignment 9-10 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 9-10 - User Input & Conditional Statements</h2>
+
+        <div class="question"><span>1. City welcome message</span>
+            <button onclick="a9101()">1</button></div>
+
+        <div class="question"><span>2. Gender greeting</span>
+            <button onclick="a9102()">2</button></div>
+
+        <div class="question"><span>3. Traffic signal</span>
+            <button onclick="a9103()">3</button></div>
+
+        <div class="question"><span>4. Remaining fuel</span>
+            <button onclick="a9104()">4</button></div>
+
+        <div class="question"><span>5. Predict outputs</span>
+            <button onclick="a9105()">5</button></div>
+
+        <div class="question"><span>6. Marks sheet</span>
+            <button onclick="a9106()">6</button></div>
+
+        <div class="question"><span>7. Guess game</span>
+            <button onclick="a9107()">7</button></div>
+
+        <div class="question"><span>Q8. Divisible by 3</span>
+            <button onclick="a910q8()">Q8</button></div>
+
+        <div class="question"><span>Q9. Even or odd</span>
+            <button onclick="a910q9()">Q9</button></div>
+
+        <div class="question"><span>10. Temperature message</span>
+            <button onclick="a91010()">10</button></div>
+
+        <div class="question"><span>11. Calculator</span>
+            <button onclick="a91011()">11</button></div>
+    </div> -->
+
+    <!-- assignment 12-13 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 12-13 - If, Else & Else If</h2>
+
+        <div class="question"><span>1. Identify character type</span>
+            <button onclick="a12131()">1</button></div>
+
+        <div class="question"><span>2. Compare two integers</span>
+            <button onclick="a12132()">2</button></div>
+
+        <div class="question"><span>3. Positive, negative or zero</span>
+            <button onclick="a12133()">3</button></div>
+
+        <div class="question"><span>4. Vowel check</span>
+            <button onclick="a12134()">4</button></div>
+
+        <div class="question"><span>5. Password validation</span>
+            <button onclick="a12135()">5</button></div>
+
+        <div class="question"><span>6. Correct if/else statement</span>
+            <button onclick="a12136()">6</button></div>
+
+        <div class="question"><span>7. Greeting by 24-hour time</span>
+            <button onclick="a12137()">7</button></div>
+    </div> -->
+
+    <!-- assignment 13-15 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 13-15 - Arrays</h2>
+
+        <div class="question"><span>1-6. Different arrays</span>
+            <button onclick="a13151()">1-6</button></div>
+
+        <div class="question"><span>7. Education qualifications</span>
+            <button onclick="a13157()">7</button></div>
+
+        <div class="question"><span>Q8. Student scores</span>
+            <button onclick="a1315q8()">Q8</button></div>
+
+        <div class="question"><span>Q9. Color array operations</span>
+            <button onclick="a1315q9()">Q9</button></div>
+
+        <div class="question"><span>10. Sort scores</span>
+            <button onclick="a131510()">10</button></div>
+
+        <div class="question"><span>11. Selected cities</span>
+            <button onclick="a131511()">11</button></div>
+
+        <div class="question"><span>12. Join array into string</span>
+            <button onclick="a131512()">12</button></div>
+
+        <div class="question"><span>13. FIFO</span>
+            <button onclick="a131513()">13</button></div>
+
+        <div class="question"><span>14. LIFO</span>
+            <button onclick="a131514()">14</button></div>
+
+        <div class="question"><span>15. Phone manufacturers</span>
+            <button onclick="a131515()">15</button></div>
+    </div> -->
+
+    <!-- assignment 17-20 -->
+    <!-- <div class="assignment">
+        <h2>Assignment 17-20 - Arrays and Loops</h2>
+
+        <div class="question"><span>1. Empty multidimensional array</span>
+            <button onclick="a17201()">1</button></div>
+
+        <div class="question"><span>2. Create matrix</span>
+            <button onclick="a17202()">2</button></div>
+
+        <div class="question"><span>3. Counting 1 to 10</span>
+            <button onclick="a17203()">3</button></div>
+
+        <div class="question"><span>4. Multiplication table</span>
+            <button onclick="a17204()">4</button></div>
+
+        <div class="question"><span>5. Display fruit names</span>
+            <button onclick="a17205()">5</button></div>
+
+        <div class="question"><span>6. Number series</span>
+            <button onclick="a17206()">6</button></div>
+
+        <div class="question"><span>7. Search bakery item</span>
+            <button onclick="a17207()">7</button></div>
+
+        <div class="question"><span>Q8. Largest number</span>
+            <button onclick="a1720q8()">Q8</button></div>
+
+        <div class="question"><span>Q9. Smallest number</span>
+            <button onclick="a1720q9()">Q9</button></div>
+
+        <div class="question"><span>10. Multiples of 5</span>
+            <button onclick="a172010()">10</button></div>
+    </div> -->
+
+    <div class="assignment">
+        <h2>Result</h2>
+        <div class="output" id="output">
+            Click any question's button to see its result here.
+        </div>
+    </div>
+
+</div>
+
+<script src="assignments.js"></script>
+</body>
+</html>
